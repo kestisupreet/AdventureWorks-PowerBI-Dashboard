@@ -33,3 +33,33 @@ Screenshots of the dashboard will be added here.
 Supreet Kesti
 
 B.Tech Computer Science & Engineering Graduate (2026)
+
+## Dataset
+
+The project uses the AdventureWorks dataset, containing:
+
+- Calendar Lookup
+- Customer Lookup
+- Product Lookup
+- Product Categories Lookup
+- Product Subcategories Lookup
+- Sales Data (2020, 2021, 2022)
+- Returns Data
+- Territory Lookup
+- Product Category Sales (Unpivot Demo)
+
+All CSV source files are available in the `dataset/` folder.
+
+## Repository Structure
+
+```text
+AdventureWorks-PowerBI-Dashboard/
+│
+├── AdventureWorks%20Report_FINAL.pbix
+├── README.md
+└── dataset/
+    ├── Calendar Lookup.csv
+    ├── Customer Lookup.csv
+    ├── Product Lookup.csv
+    └── Other source CSV files
+```
