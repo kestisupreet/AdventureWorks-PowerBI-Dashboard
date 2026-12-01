@@ -63,3 +63,17 @@ AdventureWorks-PowerBI-Dashboard/
     ├── Product Lookup.csv
     └── Other source CSV files
 ```
+## Dashboard Screenshots
+
+### 1. Dashboard Overview
+
+### 2. Map Analysis
+
+### 3. Products Analysis
+
+### 4. Customer Analysis
+
+### 5. Category Tooltip
+
+### 6. Key Influencers
+
